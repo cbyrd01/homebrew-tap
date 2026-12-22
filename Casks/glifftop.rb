@@ -1,6 +1,6 @@
 cask "glifftop" do
-  version "0.1.0-alpha.1"
-  sha256 "a261a6e72f93590de0a58ddc9e3b4e80c803db441dfc3d1d3c532d1862ab9579"
+  version "0.1.0-alpha.2"
+  sha256 "20d1ac06c601f8a5daf5da1035b0098f9d5e3d5c1389a07452f8d8dbe3f7bb4a"
 
   url "https://github.com/cbyrd01/glifftop/releases/download/v#{version}/Glifftop-#{version}.dmg"
   name "Glifftop"
